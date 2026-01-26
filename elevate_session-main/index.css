@@ -1,0 +1,144 @@
+* {
+            margin: 0;
+        }
+        .main-div{
+            margin-left: 40px;
+            margin-top: 30px;
+        }
+        .title {
+            font-size: 28px;
+            font-family:Google Sans, Arial, sans-serif;
+            font-weight: bold;
+            font-weight: 500;
+            margin-bottom: 6px;
+        }
+        .sub{
+            font-family: Arial, sans-serif;
+            font-size:14px;
+            font-weight: lighter;
+            color: rgb(75, 75, 75);
+        }
+        .header {
+            margin: 10px;
+            display: flex;
+            align-items: center;
+        }
+        .overview-button{
+           background-color: rgb(53, 48, 40);
+           margin-left:85px ;
+           padding-left:19px;
+           padding-right:19px;
+           padding-top:11px;
+           padding-bottom:11px;
+           font-size:14px;
+           color:rgb(255, 238, 217);
+           border-radius: 56px;
+           border: 2px solid rgb(173, 165, 165);
+           
+
+        }
+        .overview-button:hover{
+            cursor:pointer;
+        }
+        .cast-button{
+            background-color: rgb(53, 48, 40);
+           padding-left:19px;
+           padding-right:19px;
+           padding-top:11px;
+           padding-bottom:11px;
+           font-size:14px;
+           color:rgb(255, 238, 217);
+           border-radius: 56px;
+           border-width:thin;
+           margin-left:2px;
+        }
+        .cast-button:hover{
+            background-color:#59431d ;
+            cursor:pointer ;
+        }
+        .episode-button{
+           background-color: rgb(53, 48, 40);
+           padding-left:19px;
+           padding-right:19px;
+           padding-top:11px;
+           padding-bottom:11px;
+           font-size:14px;
+           color:rgb(255, 238, 217);
+           border-radius: 56px;
+           border-width:thin;
+            margin-left:2px;
+        }
+        .episode-button:hover{
+            cursor:pointer;
+            background-color:#59431d ;
+        }
+        .watchshow-button{
+          background-color: rgb(53, 48, 40);
+           padding-left:19px;
+           padding-right:19px;
+           padding-top:11px;
+           padding-bottom:11px;
+           font-size:14px;
+           color:rgb(255, 238, 217);
+           border-radius: 56px;
+           border-width:thin;
+            margin-left:2px;
+        }
+        .watchshow-button:hover{
+            cursor:pointer;
+            background-color:#59431d ;
+        }
+        .review-button{
+           background-color: rgb(53, 48, 40);
+           padding-left:19px;
+           padding-right:19px;
+           padding-top:11px;
+           padding-bottom:11px;
+           font-size:14px;
+           color:rgb(255, 238, 217);
+           border-radius: 56px;
+           border-width:thin;
+            margin-left:2px;
+        }
+        .review-button:hover{
+            cursor:pointer;
+            background-color:#59431d ;
+        }
+        .base{
+            margin-top: 20px;
+            display: flex;
+            flex-direction: row;
+        }
+        .base-div-three{
+            display: flex;
+            flex-direction: row;
+            margin-bottom: 2px;
+            height: 155px;
+        }
+        .base-div-two{
+            display: flex;
+            height: 316px;
+            flex-direction: column;
+            margin-left: 2px;
+        }
+        .base-div-four{
+            margin-right: 2px;
+            
+        }
+        .base-div-five{
+            display: flex;
+            flex-direction: column; 
+        }
+       
+        .image1{
+            border-top-left-radius: 16px;
+            border-bottom-left-radius: 16px;
+        }
+        .image3{
+            border-top-right-radius:16px;
+        }
+        .image4{
+            object-fit: cover;
+            border-bottom-right-radius: 16px;
+        }
+        
